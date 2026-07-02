@@ -1,0 +1,152 @@
+/*=========================================================
+ StormLabs Navbar
+ File : navbar.css
+=========================================================*/
+
+/* ===========================
+   Navbar
+=========================== */
+
+.storm-navbar {
+
+    background: rgba(2, 6, 23, .72);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+    padding:18px 0;
+
+    transition:.35s ease;
+
+    z-index:1000;
+
+}
+
+/* ===========================
+   Logo
+=========================== */
+
+.logo-box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    cursor:pointer;
+
+}
+
+.logo-icon{
+
+    width:42px;
+
+    height:42px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:12px;
+
+    background:linear-gradient(135deg,#2563EB,#06B6D4);
+
+    color:#fff;
+
+    font-size:20px;
+
+    box-shadow:0 8px 25px rgba(37,99,235,.35);
+
+}
+
+.logo-text{
+
+    font-size:1.55rem;
+
+    font-weight:700;
+
+    color:#ffffff;
+
+    letter-spacing:.4px;
+
+}
+
+.logo-text span{
+
+    color:#38BDF8;
+
+}
+
+/* ===========================
+   Navigation Links
+=========================== */
+
+.navbar-nav{
+
+    gap:10px;
+
+}
+
+.nav-link{
+
+    position:relative;
+
+    color:#CBD5E1 !important;
+
+    font-weight:500;
+
+    padding:10px 18px !important;
+
+    transition:.3s;
+
+}
+
+.nav-link:hover{
+
+    color:#ffffff !important;
+
+}
+
+/* Animated underline */
+
+.nav-link::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:18px;
+
+    bottom:4px;
+
+    width:0;
+
+    height:2px;
+
+    background:#38BDF8;
+
+    transition:.3s;
+
+}
+
+.nav-link:hover::after,
+
+.nav-link.active::after{
+
+    width:calc(100% - 36px);
+
+}
+
+/* Active page */
+
+.nav-link.active{
+
+    color:#38BDF8 !important;
+
+}

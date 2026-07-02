@@ -1,0 +1,137 @@
+/*=========================================================
+ StormLabs Footer
+=========================================================*/
+
+.storm-footer{
+
+background:#050B18;
+
+padding:90px 0 30px;
+
+border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+.footer-logo{
+
+font-size:2rem;
+
+font-weight:700;
+
+margin-bottom:20px;
+
+}
+
+.footer-logo span{
+
+color:#38BDF8;
+
+}
+
+.footer-description{
+
+color:#94A3B8;
+
+line-height:1.8;
+
+margin-bottom:30px;
+
+}
+
+.footer-social{
+
+display:flex;
+
+gap:15px;
+
+}
+
+.footer-social a{
+
+width:45px;
+
+height:45px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:#111827;
+
+border-radius:50%;
+
+color:white;
+
+transition:.35s;
+
+font-size:1.2rem;
+
+}
+
+.footer-social a:hover{
+
+background:#2563EB;
+
+transform:translateY(-4px);
+
+}
+
+.storm-footer h5{
+
+margin-bottom:20px;
+
+}
+
+.storm-footer ul{
+
+padding:0;
+
+list-style:none;
+
+}
+
+.storm-footer li{
+
+margin-bottom:12px;
+
+color:#94A3B8;
+
+}
+
+.storm-footer a{
+
+color:#94A3B8;
+
+text-decoration:none;
+
+transition:.3s;
+
+}
+
+.storm-footer a:hover{
+
+color:#38BDF8;
+
+}
+
+.footer-bottom{
+
+text-align:center;
+
+padding-top:25px;
+
+color:#64748B;
+
+font-size:.9rem;
+
+}
+
+.storm-footer hr{
+
+margin:60px 0 20px;
+
+border-color:rgba(255,255,255,.08);
+
+}

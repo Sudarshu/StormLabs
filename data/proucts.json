@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "slug": "smart-water-tank-controller",
+        "name": "Smart Water Tank Controller",
+        "category": "Smart Home",
+        "price": 2499,
+        "currency": "INR",
+        "status": "Coming Soon",
+        "featured": true,
+        "stock": 0,
+        "rating": 5,
+        "shortDescription": "Wireless automatic water tank monitoring system.",
+        "description": "An intelligent controller that automatically monitors tank levels and controls the motor with wireless communication.",
+        "image": "assets/products/water-tank-controller/thumbnail.jpg",
+        "gallery": [
+            "assets/products/water-tank-controller/gallery1.jpg"
+        ],
+        "tags": [
+            "IoT",
+            "Wireless",
+            "ESP32",
+            "Smart Home"
+        ]
+    },
+    {
+        "id": 2,
+        "slug": "vehicle-security-system",
+        "name": "Vehicle Security System",
+        "category": "Automotive",
+        "price": 4999,
+        "currency": "INR",
+        "status": "In Development",
+        "featured": true,
+        "stock": 0,
+        "rating": 5,
+        "shortDescription": "Fingerprint and mobile-based vehicle security.",
+        "description": "Embedded automotive security solution supporting biometric authentication and mobile access.",
+        "image": "assets/products/vehicle-security/thumbnail.jpg",
+        "gallery": [
+            "assets/products/vehicle-security/gallery1.jpg"
+        ],
+        "tags": [
+            "Automotive",
+            "Fingerprint",
+            "CAN",
+            "Bluetooth"
+        ]
+    }
+]
